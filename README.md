@@ -12,13 +12,13 @@ The notebook loads a CSV dataset named `fake_news_dataset.csv`.
 
 The dataset contains fields including:
 
-- `title` — news article headline
-- `text` — news article content
-- `source` — news source
-- `author` — author information
-- `date` — publication date
-- `category` — news category
-- `label` — target variable used for classification
+- `title` - news article headline
+- `text` - news article content
+- `source` - news source
+- `author` - author information
+- `date` - publication date
+- `category` - news category
+- `label` - target variable used for classification
 
 > **Note:** The notebook assumes the target column is named `label`.
 
@@ -103,10 +103,10 @@ The split uses `random_state=42`.
 
 Four classification algorithms are trained and evaluated:
 
-1. **K-Nearest Neighbors (KNN)** — `n_neighbors=5`
-2. **Logistic Regression** — `max_iter=1000`
-3. **Random Forest** — `n_estimators=100`
-4. **Neural Network (MLP)** — one hidden layer with 100 neurons and `max_iter=300`
+1. **K-Nearest Neighbors (KNN)** - `n_neighbors=5`
+2. **Logistic Regression** - `max_iter=1000`
+3. **Random Forest** - `n_estimators=100`
+4. **Neural Network (MLP)** - one hidden layer with 100 neurons and `max_iter=300`
 
 ### 9. Evaluation
 
